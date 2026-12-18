@@ -1,7 +1,7 @@
 # Rafael Melón
 
 Senior Frontend & Product Engineer. React, React Native and TypeScript; Vue and Nuxt too.
-15 years on the web; the last six at Docplanner on checkout and payments: the React Native apps for patients and doctors, the patient checkout in four markets and the clinics' SaaS, plus AI tooling the whole team uses.
+15 years on the web; the last six at Docplanner on checkout and payments: the React Native apps for patients and doctors, the patient checkout in six markets and the clinics' SaaS, plus AI tooling the whole team uses.
 
 I work spec-first with AI agents (Claude Code, Cursor, Codex) and keep ownership of quality and decisions.
 
